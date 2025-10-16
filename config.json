@@ -1,0 +1,13 @@
+{
+    "database": {
+        "host": "localhost",
+        "port": 5432,
+        "database": "tamtdb",
+        "user": "tamtuser",
+        "password": "TAMTTAMT"
+    },
+    "output": {
+        "directory": "./output",
+        "filename_prefix": "db_info"
+    }
+}
